@@ -1,0 +1,1 @@
+# mastering-aws-certified-generative-ai-developer-professional-aip-co01
